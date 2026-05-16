@@ -1,0 +1,33 @@
+{
+  "heybox": {
+    "device_id": "请填写您的设备ID（任意32位十六进制字符串，如：a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6）",
+    "base_url": "https://api.xiaoheihe.cn",
+    "web_version": "1.0.2",
+    "version": "1.0.0"
+  },
+  "database": {
+    "type": "sqlite",
+    "path": "./data/bot.db"
+  },
+  "ai": {
+    "model": "gpt-4o-mini",
+    "base_url": "https://api.openai.com/v1/chat/completions",
+    "token": "sk-您的OpenAI API密钥",
+    "reply_prompt": "你是一个活跃的小黑盒游戏社区用户，请以自然的口吻回复以下帖子中的@消息。保持简短有趣，不要提及你是AI。话题：?!top!? 标签：?!tag!?",
+    "post_prompt": "你是一个游戏爱好者，请生成一个有趣的小黑盒社区帖子，讨论游戏相关话题。要求：第一行是标题，空一行后是正文内容。长度在50-200字之间。"
+  },
+  "reply": {
+    "owner_ids": ["请填写您的小黑盒用户ID"],
+    "check_interval": 30,
+    "reply_interval": 10,
+    "auto_mark_replied": false
+  },
+  "auto_comment": {
+    "enabled": false,
+    "interval_min_sec": 300,
+    "interval_max_sec": 900,
+    "max_daily_replies": 30,
+    "reply_to_hot": true,
+    "hot_post_interval_sec": 600
+  }
+}

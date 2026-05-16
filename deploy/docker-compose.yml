@@ -1,0 +1,14 @@
+services:
+  heybox-robot:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    container_name: heybox-robot
+    restart: unless-stopped
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cookie.json:/app/cookie.json
+      - ./data:/app/data
+      - ./log:/app/log
+    environment:
+      - TZ=Asia/Shanghai

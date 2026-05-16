@@ -1,0 +1,28 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+heybox-robot
+heybox-robot.exe
+
+# Data & Config
+config.json
+cookie.json
+data/
+*.db
+
+# Logs
+log/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# AI
+.reasonix

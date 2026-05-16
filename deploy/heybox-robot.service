@@ -1,0 +1,17 @@
+[Unit]
+Description=heybox-robot - Xiaoheihe Auto Bot
+After=network.target
+
+[Service]
+Type=simple
+User=heybox
+WorkingDirectory=/opt/heybox-robot
+ExecStart=/opt/heybox-robot/heybox-robot -mode start
+ExecStartPre=/opt/heybox-robot/heybox-robot -mode login
+Restart=on-failure
+RestartSec=30
+StandardOutput=append:/opt/heybox-robot/log/stdout.log
+StandardError=append:/opt/heybox-robot/log/stderr.log
+
+[Install]
+WantedBy=multi-user.target
